@@ -1,0 +1,90 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Каналы",
+  "@appTitle": {
+    "description": "Название приложения"
+  },
+  "loginTitle": "Вход",
+  "@loginTitle": {
+    "description": "Заголовок экрана авторизации"
+  },
+  "loginSubtitle": "Войдите, чтобы читать каналы и отправлять сообщения",
+  "usernameLabel": "Логин",
+  "passwordLabel": "Пароль",
+  "loginButton": "Войти",
+  "showPassword": "Показать пароль",
+  "hidePassword": "Скрыть пароль",
+  "fieldRequired": "Заполните поле",
+  "invalidCredentials": "Неверный логин или пароль",
+  "networkError": "Не удалось связаться с сервером",
+  "serverError": "Сервис временно недоступен",
+  "unknownError": "Произошла ошибка. Попробуйте ещё раз",
+  "sessionExpired": "Сессия завершена. Войдите снова.",
+  "checkingSession": "Проверка сессии",
+  "registrationHint": "Регистрация выполняется на сайте сервера",
+  "channelsTitle": "Каналы",
+  "refresh": "Обновить",
+  "retry": "Повторить",
+  "logout": "Выйти",
+  "logoutTitle": "Выход",
+  "logoutMessage": "Выйти из аккаунта? Черновики этого пользователя будут удалены с устройства.",
+  "cancel": "Отмена",
+  "emptyChannels": "Каналов пока нет",
+  "emptyChannelsHint": "Канал появится в списке после первого сообщения в него",
+  "selectChat": "Выберите чат",
+  "loadOlder": "Загрузить предыдущие сообщения",
+  "loadingOlder": "Загрузка предыдущих сообщений",
+  "noOlderMessages": "Более ранних сообщений нет",
+  "emptyChat": "В этом канале пока нет сообщений",
+  "messageHint": "Сообщение",
+  "send": "Отправить",
+  "sendingStatus": "Отправляется",
+  "sentStatus": "Отправлено",
+  "unconfirmedStatus": "Не удалось подтвердить отправку",
+  "failedStatus": "Не удалось отправить",
+  "retrySend": "Повторить отправку",
+  "returnToEditor": "Вернуть в редактор",
+  "unconfirmedDialogTitle": "Повторная отправка",
+  "unconfirmedDialogBody": "Не удалось подтвердить отправку. Возможно, сообщение уже было доставлено. При повторной отправке оно может появиться в чате дважды. Повторить?",
+  "repeatSend": "Повторить",
+  "editorNotEmpty": "В поле уже есть новый текст. Неотправленное сообщение осталось в списке.",
+  "imageLoadError": "Не удалось загрузить изображение",
+  "imageRetry": "Повторить загрузку",
+  "close": "Закрыть",
+  "imageViewerTitle": "Изображение",
+  "openImage": "Открыть изображение",
+  "mockBanner": "Демонстрационный режим: тестовые данные",
+  "mockOffline": "Имитировать обрыв сети",
+  "mockDropResponse": "Терять ответ при отправке",
+  "demoCredentials": "Демо-вход: demo / demo",
+  "backToChannels": "К списку каналов",
+  "closeChat": "Закрыть чат",
+  "loading": "Загрузка",
+  "you": "Вы",
+  "unsupportedMessage": "Неподдерживаемое сообщение",
+  "historyKept": "Уже загруженные сообщения сохранены",
+  "loggedInAs": "Вы вошли как {name}",
+  "@loggedInAs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "messageFrom": "Сообщение от {name}",
+  "@messageFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelSemantics": "Канал {name}",
+  "@channelSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}
